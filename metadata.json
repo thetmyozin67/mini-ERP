@@ -1,0 +1,6 @@
+{
+  "name": "TradeLedger Mini-ERP",
+  "description": "Lightweight, mobile-friendly Mini-ERP for warehouse inventory, procurement QC, branch dispatch, field sales orders, delivery way plans, and expense tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
